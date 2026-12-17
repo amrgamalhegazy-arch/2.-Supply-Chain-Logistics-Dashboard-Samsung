@@ -1,7 +1,7 @@
-# 📱 Samsung Supply Chain & Logistics Performance Analytics (Power BI)
+# 📱 Supply Chain & Logistics Dashboard (Samsung-Themed Practice Dataset)
 
 ## 📌 Project Overview
-An end-to-end supply chain and logistics analytics dashboard designed for **Samsung operations**. This multi-page interactive solution models complex operational data to track order fulfillment, supplier efficiency, inventory distribution, and shipping performance—enabling faster, data-driven executive decisions.
+An end-to-end guided Power BI project built on a Samsung-themed practice dataset (following the 2026 Data Analyst Dashboard tutorial series on YouTube). This 6-page interactive solution models operational supply chain data using a Star Schema to track order fulfillment, supplier efficiency, inventory distribution, and shipping KPIs.
 
 ## 🛠️ Tech Stack & Data Modeling
 * **Data Visualization & BI:** Microsoft Power BI Desktop (6 interactive analytical views).
